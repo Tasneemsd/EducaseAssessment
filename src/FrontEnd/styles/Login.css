@@ -1,0 +1,21 @@
+@import "./Signup.css";
+
+p {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+
+button.disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+button.active {
+  background: #7b3fe4;
+  cursor: pointer;
+}
+.a2 {
+  margin-top: -8px;
+}
