@@ -18,6 +18,24 @@ const Signup = () => {
       alert("Please fill all required fields");
       return;
     }
+
+
+    if (!email.includes("@")) {
+      alert("Enter a valid email address");
+      return;
+    }
+    
+    if (!/^\d{10}$/.test(phone)) {
+      alert("Enter a valid 10-digit phone number");
+      return;
+    }
+
+    if (password.length < 6) {
+      alert("Password must be at least 6 characters");
+      return;
+    }
+
+
     const user = {
       name,
       phone,

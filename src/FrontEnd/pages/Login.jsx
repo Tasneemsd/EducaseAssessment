@@ -12,7 +12,7 @@ const Login = () => {
 
     const handleLogin = () => {
         const user = JSON.parse(localStorage.getItem("user"));
-        console.log("Attempting login with:", { email, password });
+        console.log("Attempting login with:", { email });
         if (!user) {
             alert("No account found. Please signup first.");
             console.log("No user data in localStorage.");
@@ -36,8 +36,8 @@ const Login = () => {
                 <p>Lorem ipsum dolor sit amet,</p>
                 <p className="a2">consectetur adipiscing elit.</p>
 
-                <fieldset class="fieldset">
-                    <legend>Email Address</legend>
+                <fieldset className="fieldset">
+                    <legend>Email Address <span className="required">*</span></legend>
 
                     <input
                         type="email"
@@ -46,8 +46,8 @@ const Login = () => {
                         onChange={(e) => setEmail(e.target.value)}
                     />
                 </fieldset>
-                <fieldset class="fieldset">
-                    <legend>Password</legend>
+                <fieldset className="fieldset">
+                    <legend>Password <span className="required">*</span></legend>
                     <input
                         type="password"
                         required
